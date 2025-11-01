@@ -1,0 +1,6 @@
+cd ..
+@"
+fastapi
+uvicorn
+pydantic
+"@ | Set-Content requirements.txt

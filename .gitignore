@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+.DS_Store
+*.so
+*.dll
+*.lib
+*.bin
+*.ckpt
+*.pt
+*.pth
+generated/
